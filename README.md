@@ -1,4 +1,9 @@
-# React + TypeScript + Vite
+# ant-design-admin
+
+基于 React 18、TypeScript 和 Ant Design 的后台管理模板，使用 Vite 构建。登录后，应用根据菜单配置动态生成路由，侧边栏在小屏幕上会自动切换为抽屉菜单。
+
+<details>
+<summary>Vite 插件与 ESLint 配置参考</summary>
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
@@ -48,3 +53,5 @@ export default tseslint.config({
   },
 })
 ```
+
+</details>
